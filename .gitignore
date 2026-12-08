@@ -1,0 +1,14 @@
+# Datasets and archives
+*.csv
+*.parquet
+*.tgz
+*.zip
+
+# Notebook checkpoints and system files
+.ipynb_checkpoints/
+.DS_Store
+
+# Python environments and secrets
+.venv/
+__pycache__/
+.env
