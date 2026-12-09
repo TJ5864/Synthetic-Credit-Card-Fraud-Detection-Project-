@@ -1,0 +1,96 @@
+In order to run the files for grading you need to download the data from this github
+- https://github.com/IBM/TabFormer/tree/main/data/credit_card
+
+The Dataset is compressed you must unzip the file and use the CSV when running the code. In my code we take blocks of the data since the dataset
+is to large to run all at once. 
+The outputs of my code are also present in the github if for some reason you can't run the code due to the size of the dataset. 
+
+Below are AI generated Steps to run the project. i'll also attach a zip file to the submission as well. 
+
+DATA DOWNLOAD AND RUN INSTRUCTIONS
+
+1. DOWNLOAD THE DATASET
+
+The full dataset is not included in the repository because of its size.
+
+Visit IBM's official dataset directory:
+
+https://github.com/IBM/TabFormer/tree/main/data/credit_card
+
+Follow the download link in that directory. IBM also provides this
+alternative download location:
+
+https://ibm.box.com/v/tabformer-data
+
+Download the transaction archive, which may be named transactions.tgz.
+
+A .tgz file is a compressed archive. Extract it to access the CSV.
+
+Locate card_transaction.v1.csv and place it directly inside the project
+folder, alongside the notebooks.
+
+Expected folder structure:
+
+Synthetic-Credit-Card-Fraud-Detection-Project-/
+    card_transaction.v1.csv
+    LogisticRegression.ipynb
+    Kmean.ipynb
+    NNetwork.ipynb
+    decision_tree.ipynb
+
+Keep the CSV filename unchanged unless you also update the notebook paths.
+
+IMPORTANT: Do not open the full CSV in Excel. It contains approximately
+24 million transactions. The notebooks use limited or chunked reading
+to manage memory. Allow sufficient storage for the archive and extracted
+CSV.
+
+
+2. PREPARE THE PYTHON ENVIRONMENT
+
+Open Terminal in the project folder.
+
+Python 3.11 was used during development. Using the same version is
+recommended.
+
+Create a virtual environment:
+
+python3 -m venv .venv
+
+Activate it on macOS or Linux:
+
+source .venv/bin/activate
+
+On Windows, activate it with:
+
+.venv\Scripts\activate
+
+Install the main dependencies:
+
+python -m pip install pandas numpy scipy scikit-learn matplotlib torch jupyter ipykernel
+
+These commands install currently available package versions. If exact
+dependency versions are supplied elsewhere in the repository, use those
+versions instead.
+
+
+3. OPEN THE NOTEBOOKS
+
+Option A: Jupyter
+
+From the project folder, run:
+
+jupyter notebook
+
+Open the desired notebook in the browser.
+
+Option B: VS Code
+
+Install the Python and Jupyter extensions.
+Open the project folder.
+Open a notebook.
+Select the Python kernel associated with the environment created above.
+
+
+5. RUN THE NOTEBOOKS
+
