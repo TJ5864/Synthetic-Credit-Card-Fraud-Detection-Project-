@@ -5,7 +5,7 @@ The Dataset is compressed you must unzip the file and use the CSV when running t
 is to large to run all at once. 
 The outputs of my code are also present in the github if for some reason you can't run the code due to the size of the dataset. 
 
-Below are AI generated Steps to run the project. i'll also attach a zip file to the submission as well. 
+Below are Steps to run the project
 
 DATA DOWNLOAD AND RUN INSTRUCTIONS
 
@@ -17,80 +17,10 @@ Visit IBM's official dataset directory:
 
 https://github.com/IBM/TabFormer/tree/main/data/credit_card
 
-Follow the download link in that directory. IBM also provides this
-alternative download location:
+the dropbox similar has a compressed file containing the data here - This transactions.tgz file is also available from Box: https://ibm.box.com/v/tabformer-data. 
 
-https://ibm.box.com/v/tabformer-data
+After decompressing the file I only used the credit card file - card_transaction.v1.csv
 
-Download the transaction archive, which may be named transactions.tgz.
-
-A .tgz file is a compressed archive. Extract it to access the CSV.
-
-Locate card_transaction.v1.csv and place it directly inside the project
-folder, alongside the notebooks.
-
-Expected folder structure:
-
-Synthetic-Credit-Card-Fraud-Detection-Project-/
-    card_transaction.v1.csv
-    LogisticRegression.ipynb
-    Kmean.ipynb
-    NNetwork.ipynb
-    decision_tree.ipynb
-
-Keep the CSV filename unchanged unless you also update the notebook paths.
-
-IMPORTANT: Do not open the full CSV in Excel. It contains approximately
-24 million transactions. The notebooks use limited or chunked reading
-to manage memory. Allow sufficient storage for the archive and extracted
-CSV.
-
-
-2. PREPARE THE PYTHON ENVIRONMENT
-
-Open Terminal in the project folder.
-
-Python 3.11 was used during development. Using the same version is
-recommended.
-
-Create a virtual environment:
-
-python3 -m venv .venv
-
-Activate it on macOS or Linux:
-
-source .venv/bin/activate
-
-On Windows, activate it with:
-
-.venv\Scripts\activate
-
-Install the main dependencies:
-
-python -m pip install pandas numpy scipy scikit-learn matplotlib torch jupyter ipykernel
-
-These commands install currently available package versions. If exact
-dependency versions are supplied elsewhere in the repository, use those
-versions instead.
-
-
-3. OPEN THE NOTEBOOKS
-
-Option A: Jupyter
-
-From the project folder, run:
-
-jupyter notebook
-
-Open the desired notebook in the browser.
-
-Option B: VS Code
-
-Install the Python and Jupyter extensions.
-Open the project folder.
-Open a notebook.
-Select the Python kernel associated with the environment created above.
-
-
-5. RUN THE NOTEBOOKS
+WARNING: The file is very big and my computer could barely handle it. It slowed my mac and used up all more storage that I now have had to delete. 
+The runs from the files are all saved inside them and on the Github. Hopefully you can use these instead of running the individual files. Thank you. 
 
